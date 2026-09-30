@@ -6,9 +6,19 @@ This repository will host the official resources for **EgoMaize**, a first-perso
 
 ## Status
 
-The dataset is currently undergoing final review before public release. We are checking annotation consistency, file organization, data integrity, and documentation to ensure that the released version is clean and reproducible.
+The data-only release of EgoMaize is now publicly available. This release contains the dataset resources for the 301-image benchmark.
 
-The dataset, code, and usage instructions will be open-sourced in the next few days.
+Code, evaluation scripts, and additional documentation will be added progressively.
+
+## Dataset Download
+
+The current data-only release can be downloaded from Baidu Netdisk:
+
+* File: `EgoMaize_dataset_301_data_only_20260929.zip`
+* Link: [https://pan.baidu.com/s/1iNJ_iTZUatdFza3ufMZXag?pwd=yk34](https://pan.baidu.com/s/1iNJ_iTZUatdFza3ufMZXag?pwd=yk34)
+* Extraction code: `yk34`
+
+Users can download the dataset directly from the link above. The data archive is not stored in this GitHub repository.
 
 ## Overview
 
@@ -20,8 +30,7 @@ The benchmark is designed to support research on segmentation under occlusion an
 
 This repository will include:
 
-* Dataset download instructions
-* Annotation files
+* Annotation format documentation
 * Benchmark splits
 * Evaluation scripts
 * Baseline configuration files
@@ -36,4 +45,4 @@ The citation information will be added after the official release.
 For questions, please contact:
 
 **Jiayi Li**
-Email: [lijiayi12jad@gmail.com](mailto:lijiayi12jad@gmail.com)
+Email: [jaaaaaaa_d@emails.bjut.edu.cn](mailto:jaaaaaaa_d@emails.bjut.edu.cn)
