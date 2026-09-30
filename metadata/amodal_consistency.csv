@@ -1,0 +1,10 @@
+metric,value
+protocol,full_amodal
+num_images,5
+num_annotators,4
+mean_iou,0.585999843
+std_iou,0.121645659
+mean_center_dx_pixels,36.51219759
+mean_center_dy_pixels,58.07224445
+mean_center_distance_pixels,78.33519434
+num_matched_instances,90

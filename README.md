@@ -20,6 +20,13 @@ The current data-only release can be downloaded from Baidu Netdisk:
 
 Users can download the dataset directly from the link above. The data archive is not stored in this GitHub repository.
 
+## Repository Contents
+
+This repository currently provides lightweight resources that are useful for reproducing the benchmark setup:
+
+* `splits/`: COCO-style train/validation/test annotation files for the 301-image benchmark.
+* `metadata/`: dataset-level statistics and annotation consistency summaries.
+
 ## Overview
 
 EgoMaize focuses on first-person maize instance segmentation in real field environments, where plants often exhibit severe occlusion, partial visibility, ambiguous boundaries, and same-class overlap.
@@ -31,7 +38,6 @@ The benchmark is designed to support research on segmentation under occlusion an
 This repository will include:
 
 * Annotation format documentation
-* Benchmark splits
 * Evaluation scripts
 * Baseline configuration files
 * Documentation for the annotation protocol

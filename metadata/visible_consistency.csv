@@ -1,0 +1,9 @@
+metric,value
+num_images,10
+num_annotators,4
+mean_iou,0.710294316
+std_iou,0.093397758
+mean_center_dx_pixels,19.25681555
+mean_center_dy_pixels,61.15001761
+mean_center_distance_pixels,71.61793
+num_heldout_instances_for_center_offset,139
